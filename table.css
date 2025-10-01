@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+    background-image: url(Arshad\ Car\ Buggatti.png.jpeg );
+    backdrop-filter: blur(2.5px);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+    
+}
+table {
+    background:rgb(0,0,0,0.5);
+    background-blend-mode: darken;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    background-position: center;
+    overflow: hidden;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    font-weight: 400;
+    color: white; 
+
+}
+
+th {
+    background-color: rgba(6, 78, 6, 0.738);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: white;
+   
+}
+
+tr:hover {
+    background-color: rgba(47, 46, 53, 0.716);
+}
+h1{
+    /* margin-top: -700px; */
+    align-items: center;
+    /* overflow: hidden; */
+}
